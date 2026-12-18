@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-heading: "Avenir Next", var(--font-heading-fallback), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Halyard Text", var(--font-body-fallback), -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-navy-950: #051d2b;
+  --color-navy-900: #063b56;
+  --color-navy-800: #064e70;
+  --color-navy-700: #0b628c;
+  --color-teal-600: #1177a6;
+  --color-ice-100: #e8f1f6;
+  --color-ice-50: #f3f7fa;
+  --color-slate-100: #f1f4f7;
+  --color-slate-200: #e2e8ef;
+  --color-slate-400: #8c9bab;
+  --color-slate-600: #4c5d6e;
+  --color-slate-800: #1e2d3b;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  color: #1e2d3b;
+  background-color: #ffffff;
+  line-height: 1.65;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+::selection {
+  background-color: #0e3b5c;
+  color: #ffffff;
+}
